@@ -11,3 +11,4 @@ dist/
 *.wav
 data/*.pdf
 .DS_Store
+helloq_changes
