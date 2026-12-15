@@ -1,0 +1,4 @@
+# Only for EMBED_PROVIDER=local (a sentence-transformers model inside the container).
+# Install CPU-only PyTorch first:  pip install torch --index-url https://download.pytorch.org/whl/cpu
+-r requirements.txt
+sentence-transformers>=3,<6

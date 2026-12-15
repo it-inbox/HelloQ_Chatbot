@@ -1,0 +1,25 @@
+{
+  "name": "@helloq/chat",
+  "version": "1.0.0",
+  "description": "The HelloQ support chat for React: used by the dashboard and by the website.",
+  "type": "module",
+  "main": "./dist/helloq-chat.js",
+  "module": "./dist/helloq-chat.js",
+  "exports": {
+    ".": "./dist/helloq-chat.js",
+    "./style.css": "./dist/helloq-chat.css",
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "src"],
+  "sideEffects": ["*.css"],
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.0"
+  }
+}

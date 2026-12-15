@@ -1,0 +1,149 @@
+[
+  {
+    "id": "profile_setup",
+    "title": "How to Setup the Login and Profile details",
+    "url": "https://youtu.be/3qPbNs_jVpA",
+    "description": "Create a HelloQ account, complete onboarding, enter personal details, choose pronouns and preferences, upload profile photos, and complete identity verification.",
+    "keywords": [
+      "login",
+      "sign in",
+      "signup",
+      "sign up",
+      "register",
+      "registration",
+      "create account",
+      "onboarding",
+      "profile creation",
+      "identity verification"
+    ]
+  },
+  {
+    "id": "chat_likes_dating",
+    "title": "How to Check Chat, Likes and Smart Dating Feature in HelloQ App",
+    "url": "https://youtu.be/6xRaAE9C5Vw",
+    "description": "Use HelloQ chat, manage conversations, check likes and matches, use AI icebreakers, discover profiles, and explore personalized smart dating suggestions.",
+    "keywords": [
+      "chat",
+      "messages",
+      "likes",
+      "match",
+      "matches",
+      "icebreakers",
+      "dating ideas",
+      "date ideas",
+      "discover profiles",
+      "verified profiles"
+    ]
+  },
+  {
+    "id": "profile_settings",
+    "title": "How to Edit and Manage Profile and Setting in HelloQ App",
+    "url": "https://youtu.be/Yb6fjYnD_pE",
+    "description": "Edit profile details and photos, manage privacy, online status, read receipts, location settings, notifications, account settings, subscriptions, safety controls, and account deletion.",
+    "keywords": [
+      "edit profile",
+      "change photo",
+      "profile picture",
+      "privacy",
+      "hide age",
+      "online status",
+      "read receipts",
+      "location",
+      "ghost mode",
+      "notifications",
+      "settings",
+      "delete account",
+      "logout",
+      "log out",
+      "subscription",
+      "safety",
+      "block",
+      "report"
+    ]
+  },
+  {
+    "id": "mirror_ai",
+    "title": "How to Use Mirror AI Astrology and Who I am Feature in HelloQ",
+    "url": "https://youtu.be/uWpTR8zkPZU",
+    "description": "Explore Mirror AI Astrology, Who Am I, personality insights, attachment styles, love languages, emotional intelligence, core values, AI self-discovery chats, and conversation session management.",
+    "keywords": [
+      "mirror ai",
+      "astrology",
+      "who am i",
+      "personality",
+      "attachment style",
+      "love languages",
+      "core values",
+      "self discovery",
+      "emotional intelligence",
+      "communication insights",
+      "reflection",
+      "ai journey"
+    ]
+  },
+  {
+    "id": "ai_spotlight_events",
+    "title": "AI Spotlight and Events in HelloQ App",
+    "url": "https://youtu.be/UiQBCC-l7Sc?si=LKw5xcF00Pwhp4YN",
+    "description": "Use AI Spotlight to get noticed and join HelloQ events: find events, register, and meet people at them.",
+    "keywords": [
+      "spotlight",
+      "ai spotlight",
+      "events",
+      "event",
+      "join event",
+      "register for event",
+      "boost profile"
+    ]
+  },
+  {
+    "id": "premium_features",
+    "title": "Features and Types of Premium in HelloQ App",
+    "url": "https://youtu.be/6s4N41dZeug?si=a3QMprXvu_XRhVsd",
+    "description": "See the HelloQ Premium plans, what each plan includes, and how to subscribe or manage a subscription.",
+    "keywords": [
+      "premium",
+      "plans",
+      "plan",
+      "subscription",
+      "subscribe",
+      "upgrade",
+      "pricing",
+      "price",
+      "what does premium include"
+    ]
+  },
+  {
+    "id": "discover_match_safety",
+    "title": "Discover, Match, Safety and Personalization Features in HelloQ",
+    "url": "https://youtu.be/j4DAfMVOeGo?si=sE-usabp-BBDWpkj",
+    "description": "Use Discover and Match, filters and personalization, and the safety tools such as verification, block and report.",
+    "keywords": [
+      "discover",
+      "match",
+      "filters",
+      "personalization",
+      "personalisation",
+      "safety",
+      "verified",
+      "block",
+      "report",
+      "preferences"
+    ]
+  },
+  {
+    "id": "nearby_connections",
+    "title": "Explore Nearby Connections and Matches in HelloQ App",
+    "url": "https://youtu.be/YoEBNa5kD94?si=81aahaOf3GWFCAWk",
+    "description": "Find people and matches near you, and control how your location is used.",
+    "keywords": [
+      "nearby",
+      "near me",
+      "nearby connections",
+      "distance",
+      "location",
+      "map",
+      "close to me"
+    ]
+  }
+]

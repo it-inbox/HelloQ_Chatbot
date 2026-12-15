@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      # Only what the tests need: provider SDKs and PyTorch are imported lazily, so skipped here.
+      - run: pip install fastapi httpx pydantic pydantic-settings python-dotenv python-multipart redis pytest ruff
+      - run: ruff check .
+      - run: pytest -q
+      # The safety list (tests/eval/safety_cases.json): attacks, refusals, sensitive replies, risky answers.
+      - run: pytest tests/test_eval_cases.py -q -rxX
+      - run: npm test
+
+  dashboard:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend/dashboard
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm test
+      - run: npm install --no-audit --no-fund
+      - run: npm run build
+
+  chat:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend/chat
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm test
+      - run: npm install --no-audit --no-fund
+      - run: npm run build

@@ -1,0 +1,4 @@
+# NVIDIA NeMo Guardrails (optional extra checks, see docs/nemo-guardrails.md).
+# Docs: https://docs.nvidia.com/nemo/guardrails/ (version pinned to the latest stable release checked: 0.24.x)
+-r requirements.txt
+nemoguardrails>=0.24,<0.25

@@ -1,0 +1,35 @@
+# Whole stack: dashboard (nginx) -> backend API -> Redis.  MongoDB is NOT run here: it is MongoDB Atlas.
+#   cp backend/.env.example backend/.env
+#   fill in GROQ_API_KEY, MONGO_URI (your Atlas connection string), SESSION_SECRET, ADMIN_PASSWORD_HASH
+#   docker compose up --build
+#   Dashboard + test chat:  http://localhost:8080      Embeddable chat page / API:  http://localhost:8000
+# Atlas must allow connections from the machine running Docker (Atlas > Network Access).
+services:
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--maxmemory", "128mb", "--maxmemory-policy", "volatile-lru"]
+    restart: unless-stopped
+
+  app:
+    build: ./backend
+    env_file: ./backend/.env
+    environment:
+      REDIS_URL: redis://redis:6379/0
+      # Trust X-Forwarded-For only from your reverse proxy. "*" is fine ONLY if the app port
+      # is not reachable from the internet except through that proxy.
+      FORWARDED_ALLOW_IPS: "*"
+    ports:
+      - "127.0.0.1:8000:8000" # put nginx / Caddy / a cloud load balancer in front, with HTTPS
+    depends_on:
+      - redis
+    restart: unless-stopped
+
+  dashboard:
+    build:
+      context: ./frontend
+      dockerfile: dashboard/Dockerfile
+    ports:
+      - "127.0.0.1:8080:8080"
+    depends_on:
+      - app
+    restart: unless-stopped

@@ -1,0 +1,15 @@
+# Runtime dependencies. Before deploying, pin exact versions (pip freeze > constraints.txt).
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+python-multipart>=0.0.9
+pydantic>=2.7,<3
+pydantic-settings>=2.3,<3
+python-dotenv>=1.0,<2
+groq>=0.30
+tavily-python>=0.5,<1
+langgraph>=0.3,<2
+redis>=5,<7
+pymongo>=4.8,<5
+pymupdf>=1.24,<2
+httpx>=0.27,<1  # OpenAI embeddings API
+truststore>=0.9

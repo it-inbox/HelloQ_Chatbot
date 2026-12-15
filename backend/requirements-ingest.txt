@@ -1,0 +1,4 @@
+# Only needed on the machine that runs the ingestion scripts.
+-r requirements.txt
+playwright>=1.45,<2
+# then, once:  playwright install chromium

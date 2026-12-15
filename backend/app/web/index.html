@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qbot · HelloQ Support</title>
+  <link rel="icon" href="/static/img/helloq-logo.png">
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <main class="app is-welcome" id="app">
+    <header class="chat-header">
+      <div class="brand">
+        <span class="orb orb-brand" aria-hidden="true"><i></i><i></i></span>
+        <div class="brand-text">
+          <h1>Qbot</h1>
+          <p>HelloQ Support</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="newChat" type="button" class="header-button">New chat</button>
+        <span id="status" role="status">Checking…</span>
+        <button id="closeChat" type="button" class="close-button" aria-label="Close chat" hidden>×</button>
+      </div>
+    </header>
+
+    <div class="notice">
+      I can help with features, settings and troubleshooting. Please don't share passwords or
+      payment details. Messages are kept briefly so I can follow the conversation.
+    </div>
+
+    <section id="welcome" class="welcome" aria-label="Welcome">
+      <div class="welcome-main">
+        <h2 class="hero-title">Hi, I'm <span class="accent">Qbot</span>. Ask me about <span class="accent">HelloQ</span>.</h2>
+        <div class="hero-orb">
+          <span class="hello">Hello!</span>
+          <span class="orb orb-hero" aria-hidden="true"><i></i><i></i></span>
+          <span class="orb-glow" aria-hidden="true"></span>
+        </div>
+      </div>
+      <div class="welcome-foot">
+        <p class="hero-text">Get instant help and support with any HelloQ feature, setting or problem.</p>
+        <div id="starters" class="starters" role="group" aria-label="Suggested questions"></div>
+        <p id="heroNotice" class="hero-notice"></p>
+      </div>
+    </section>
+
+    <section id="messages" role="log" aria-live="polite" aria-label="Conversation"></section>
+
+    <div id="preview" hidden>
+      <img id="thumbnail" alt="Selected screenshot">
+      <button id="removeImage" type="button">Remove image ×</button>
+    </div>
+
+    <form id="chatForm">
+      <input id="image" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+      <button id="attach" class="icon-btn" type="button" aria-label="Attach a screenshot" title="Attach a screenshot"></button>
+      <!-- Hidden for now. Remove the hidden attribute to bring the camera button back. -->
+      <button id="camera" class="icon-btn" type="button" aria-label="Take a photo" title="Take a photo" hidden></button>
+      <label for="message" class="visually-hidden">Your question</label>
+      <div class="field">
+        <textarea id="message" rows="1" maxlength="4000" required placeholder="Write your message"></textarea>
+      </div>
+      <button id="mic" class="icon-btn" type="button" aria-label="Speak your question" title="Speak"></button>
+      <button id="send" class="icon-btn" type="submit" aria-label="Send message" title="Send" hidden></button>
+    </form>
+
+    <video id="video" autoplay playsinline muted hidden></video>
+    <div id="cameraActions" hidden>
+      <button id="snap" type="button">Capture</button>
+      <button id="closeCamera" type="button">Close camera</button>
+    </div>
+    <canvas id="canvas" hidden></canvas>
+  </main>
+
+  <script type="module" src="/static/js/main.js"></script>
+</body>
+</html>

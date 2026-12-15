@@ -1,0 +1,5 @@
+[
+  {"question": "How do I hide my online status?", "expect_text_contains": "online status"},
+  {"question": "How can I delete my account?", "expect_text_contains": "delete"},
+  {"question": "Where do I see who liked me?", "expect_text_contains": "likes"}
+]
